@@ -1,0 +1,28 @@
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.exe
+C:\Users\Administrator\Desktop\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.deps.json
+C:\Users\Administrator\Desktop\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.runtimeconfig.json
+C:\Users\Administrator\Desktop\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.pdb
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\refint\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.pdb
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\Galaga_mygame_1\obj\Debug\net8.0\ref\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.exe
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.deps.json
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.runtimeconfig.json
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\bin\Debug\net8.0\Galaga_mygame_1.pdb
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\refint\Galaga_mygame_1.dll
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.pdb
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\Galaga_mygame_1.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\C# 프로그래밍 언어_이평원\Galaga_mygame_1\obj\Debug\net8.0\ref\Galaga_mygame_1.dll
